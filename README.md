@@ -114,4 +114,4 @@ dotnet run --project tests/ScanOnWin.UiTests -- artifacts/ui-tests
 
 ## Лицензии
 
-Собственный код — MIT. NAPS2 SDK — LGPL-2.1-or-later, Tesseract/модели — Apache-2.0, остальные компоненты имеют собственные бесплатные лицензии. `ScanOnWIN-Source.zip` включает соответствующие исходники NAPS2 в `third-party-sources/`; передавайте этот архив вместе с установщиком. См. `THIRD-PARTY-NOTICES.md`, `LICENSE-NAPS2.txt`, `licenses/` и `DEPENDENCIES.json` в готовой сборке. Этот проект не является официальным выпуском NAPS2.
+Собственный код - MIT. NAPS2 SDK - LGPL-2.1-or-later, Tesseract/модели - Apache-2.0, остальные компоненты имеют собственные бесплатные лицензии. `ScanOnWIN-Source.zip` включает соответствующие исходники NAPS2 в `third-party-sources/`; передавайте этот архив вместе с установщиком. См. `THIRD-PARTY-NOTICES.md`, `LICENSE-NAPS2.txt`, `licenses/` и `DEPENDENCIES.json` в готовой сборке. Этот проект не является официальным выпуском NAPS2.
